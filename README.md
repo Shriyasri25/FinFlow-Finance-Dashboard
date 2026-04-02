@@ -4,7 +4,7 @@ A clean, interactive finance dashboard built to track income, expenses, and spen
 
 ## Live Demo
 
-> [Add your GitHub Pages / Netlify / Vercel URL here]
+https://fin-flow-finance-dashboard.vercel.app/
 
 ## Setup Instructions
 
